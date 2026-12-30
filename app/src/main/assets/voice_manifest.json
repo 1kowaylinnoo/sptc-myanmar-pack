@@ -1,0 +1,236 @@
+{
+  "total_clips": 33,
+  "clips": [
+    {
+      "tid": "TID_TUTORIAL_CANNON_1",
+      "file": "mp3/TID_TUTORIAL_CANNON_1.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "ကြိုဆိုပါတယ် သူကြီး! သင့်ကို မျှော်နေကြတာ ကြာပါပြီ။"
+    },
+    {
+      "tid": "TID_TUTORIAL_CANNON_2",
+      "file": "mp3/TID_TUTORIAL_CANNON_2.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "ဒါက သင့်ရွာအသစ်ပါ၊ လှတယ်မလား! ဒါပေမဲ့ ပြဿနာတစ်ခုတော့ ရှိတယ်..."
+    },
+    {
+      "tid": "TID_TUTORIAL_CANNON_3",
+      "file": "mp3/TID_TUTORIAL_CANNON_3.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "အိုနိုး၊ ဂေါ်ဘလင်အုပ်စု ရောက်လာပြီ! ရွာကို ကာကွယ်ဖို့ အမြောက်တစ်လက် အမြန်ဆောက်ကြစို့!"
+    },
+    {
+      "tid": "TID_TUTORIAL_CANNON_4",
+      "file": "mp3/TID_TUTORIAL_CANNON_4.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "မြို့တော်ခန်းမကို ကာကွယ်ဖို့ အမြောက်ကို ရွာအလယ်မှာ ချပါ!"
+    },
+    {
+      "tid": "TID_TUTORIAL_CANNON_5",
+      "file": "mp3/TID_TUTORIAL_CANNON_5.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "အခုချိန် မစိပ်စေးပါနဲ့၊ ကျောက်မျက်လေးသုံးပြီး အမြန်ပြီးအောင် လုပ်လိုက်ပါ!"
+    },
+    {
+      "tid": "TID_TUTORIAL_DEFEND_1",
+      "file": "mp3/TID_TUTORIAL_DEFEND_1.mp3",
+      "character": "goblin_male",
+      "voice": "Fenrir",
+      "text_my": "ဂွါး၊ ဟိုမှာ ရောက်လာပြီ! ဂေါ်ဘလင်တို့ တိုက်ကြ!!"
+    },
+    {
+      "tid": "TID_TUTORIAL_DEFEND_1b",
+      "file": "mp3/TID_TUTORIAL_DEFEND_1b.mp3",
+      "character": "goblin_male",
+      "voice": "Fenrir",
+      "text_my": "ဂွါးဟားဟား၊ ဒါဘာလဲ? လူသားတစ်ယောက် ထပ်ရောက်လာပြန်ပြီ!"
+    },
+    {
+      "tid": "TID_TUTORIAL_DEFEND_2",
+      "file": "mp3/TID_TUTORIAL_DEFEND_2.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "ဟူး၊ ကံကောင်းသွားတယ်။ ကျေးဇူးပါ သူကြီး!"
+    },
+    {
+      "tid": "TID_TUTORIAL_DEFEND_4",
+      "file": "mp3/TID_TUTORIAL_DEFEND_4.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "ရွာကို စွမ်းအင်လိုင်းပေါ်မှာ တည်ဆောက်ထားလို့ အမြောက်က သူ့အလိုလို ပြန်ကောင်းသွားပါမယ်။"
+    },
+    {
+      "tid": "TID_TUTORIAL_DEFEND_5",
+      "file": "mp3/TID_TUTORIAL_DEFEND_5.mp3",
+      "character": "goblin_male",
+      "voice": "Fenrir",
+      "text_my": "ဂွါး၊ ရွှေတွေ! ဂေါ်ဘလင်တွေက ရွှေအရမ်းကြိုက်တယ်!"
+    },
+    {
+      "tid": "TID_TUTORIAL_WORKER_1",
+      "file": "mp3/TID_TUTORIAL_WORKER_1.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "ဝိုး၊ တော်တယ်! အခု ရွာကို တိုက်ပွဲဝင်နိုင်အောင် ပြင်ဆင်ကြစို့။"
+    },
+    {
+      "tid": "TID_TUTORIAL_WORKER_2",
+      "file": "mp3/TID_TUTORIAL_WORKER_2.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "ဒုတိယတည်ဆောက်သူ ငှားရင် အဆောက်အအုံ ၂ ခု တစ်ပြိုင်နက် ဆောက်နိုင်ပါမယ်။"
+    },
+    {
+      "tid": "TID_TUTORIAL_ELIXIR_1",
+      "file": "mp3/TID_TUTORIAL_ELIXIR_1.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "တပ်သားလေ့ကျင့်ဖို့နဲ့ အဆောက်အအုံဆောက်ဖို့ ဆေးရည် မရှိမဖြစ် လိုအပ်ပါတယ်။"
+    },
+    {
+      "tid": "TID_TUTORIAL_ELIXIR_2",
+      "file": "mp3/TID_TUTORIAL_ELIXIR_2.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "မြေအောက်ကနေ ဆေးရည် စုပ်ထုတ်လို့ရပါတယ်။ စမ်းကြည့်ကြစို့!"
+    },
+    {
+      "tid": "TID_TUTORIAL_ELIXIR_STORAGE_1",
+      "file": "mp3/TID_TUTORIAL_ELIXIR_STORAGE_1.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "ဆေးရည်စုစက်က နည်းနည်းပဲ သိမ်းထားနိုင်ပါတယ်။"
+    },
+    {
+      "tid": "TID_TUTORIAL_ELIXIR_STORAGE_2",
+      "file": "mp3/TID_TUTORIAL_ELIXIR_STORAGE_2.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "ဆေးရည်များများ စုထားနိုင်အောင် သိုလှောင်ရုံ ဆောက်ကြစို့!"
+    },
+    {
+      "tid": "TID_TUTORIAL_GOLD_STORAGE_1",
+      "file": "mp3/TID_TUTORIAL_GOLD_STORAGE_1.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "ရွှေတွေကိုလည်း လုံခြုံစွာ သိမ်းထားဖို့ နေရာလိုပါတယ်။"
+    },
+    {
+      "tid": "TID_TUTORIAL_GOLD_STORAGE_2",
+      "file": "mp3/TID_TUTORIAL_GOLD_STORAGE_2.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "ရွှေတွေ သိုလှောင်နိုင်အောင် ရွှေသိုလှောင်ရုံ ဆောက်လိုက်ပါ!"
+    },
+    {
+      "tid": "TID_TUTORIAL_BARRACK_1",
+      "file": "mp3/TID_TUTORIAL_BARRACK_1.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "သူကြီး၊ ဂေါ်ဘလင်တွေကို တိုက်ဖို့ တပ်မတော်လိုတယ်! စစ်တန်းလျား ဆောက်ကြစို့။"
+    },
+    {
+      "tid": "TID_TUTORIAL_TRAIN_1",
+      "file": "mp3/TID_TUTORIAL_TRAIN_1.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "အခု တပ်သားတွေ လေ့ကျင့်ကြစို့!"
+    },
+    {
+      "tid": "TID_TUTORIAL_TRAIN_2",
+      "file": "mp3/TID_TUTORIAL_TRAIN_2.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "စစ်တန်းလျားကို နှိပ်ပြီး တပ်လေ့ကျင့် ကို ရွေးပါ"
+    },
+    {
+      "tid": "TID_TUTORIAL_CHANGE_NAME",
+      "file": "mp3/TID_TUTORIAL_CHANGE_NAME.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "တိုက်ပွဲကောင်းလိုက်တာ! သမိုင်းမှာ သင့်အမည်ကို ဘယ်လိုမှတ်တမ်းတင်မလဲ?"
+    },
+    {
+      "tid": "TID_TUTORIAL_TOWN_HALL_1",
+      "file": "mp3/TID_TUTORIAL_TOWN_HALL_1.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "ဂေါ်ဘလင်တွေဆီက ရလာတဲ့ရွှေနဲ့ မြို့တော်ခန်းမကို အဆင့်မြှင့်လို့ ရပါပြီ။"
+    },
+    {
+      "tid": "TID_TUTORIAL_TOWN_HALL_2",
+      "file": "mp3/TID_TUTORIAL_TOWN_HALL_2.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "တော်တယ်! မြို့တော်ခန်းမ မြှင့်ပြီးလို့ အဆောက်အအုံအသစ်တွေ ထပ်ဆောက်နိုင်ပါပြီ။"
+    },
+    {
+      "tid": "TID_TUTORIAL_ACHIEVEMENTS",
+      "file": "mp3/TID_TUTORIAL_ACHIEVEMENTS.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "စိန်ခေါ်မှုအသစ်တွေ လုပ်ချင်ရင် ဒီနေရာကို နှိပ်ပြီး မေးပါ။"
+    },
+    {
+      "tid": "TID_TUTORIAL_ACHIEVEMENTS2",
+      "file": "mp3/TID_TUTORIAL_ACHIEVEMENTS2.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "သူကြီး၊ ဘာလုပ်ရမလဲ သိနေပြီပဲ။ တစ်ရွာလုံးက သင့်ကို အားကိုးနေပါတယ်!"
+    },
+    {
+      "tid": "TID_GOBLIN_SPEAKS_1",
+      "file": "mp3/TID_GOBLIN_SPEAKS_1.mp3",
+      "character": "goblin_male",
+      "voice": "Fenrir",
+      "text_my": "ဂွါး! မင်းနဲ့ငါ မပြီးသေးဘူးကွ!"
+    },
+    {
+      "tid": "TID_GOBLIN_SPEAKS_2",
+      "file": "mp3/TID_GOBLIN_SPEAKS_2.mp3",
+      "character": "goblin_male",
+      "voice": "Fenrir",
+      "text_my": "တစ်ခါနိုင်သွားပေမဲ့ ဒီဂေါ်ဘလင်စခန်းက ပိုခက်တယ်ကွ!"
+    },
+    {
+      "tid": "TID_TUTORIAL_GOLDSTORAGE",
+      "file": "mp3/TID_TUTORIAL_GOLDSTORAGE.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "အဖိုးတန်ရွှေတွေ သိမ်းဖို့ နေရာလည်း လိုပါတယ်!"
+    },
+    {
+      "tid": "TID_TUTORIAL_ELIXIRSTORAGE",
+      "file": "mp3/TID_TUTORIAL_ELIXIRSTORAGE.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "အဲဒီဆေးရည်တွေ သိမ်းဖို့ နေရာလည်း လိုပါတယ်!"
+    },
+    {
+      "tid": "TID_TUTORIAL_ATTACK_NPC_1",
+      "file": "mp3/TID_TUTORIAL_ATTACK_NPC_1.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "မျှော်စင်မှော်ဆရာတွေ ကူညီဖို့ ရောက်လာပြီ! ဂေါ်ဘလင်စခန်းကို ရှင်းပစ်ကြစို့!"
+    },
+    {
+      "tid": "TID_TUTORIAL_ATTACK_NPC_2",
+      "file": "mp3/TID_TUTORIAL_ATTACK_NPC_2.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "တော်တယ်။ အခု ဂေါ်ဘလင်တွေကို သွားဆော်ကြစို့!"
+    },
+    {
+      "tid": "TID_PLACEMENT_HINT_TUTORIAL1",
+      "file": "voices/TID_PLACEMENT_HINT_TUTORIAL1.mp3",
+      "character": "villager_female",
+      "voice": "Aoede",
+      "text_my": "တပ်သားချရန် လွတ်နေသောနေရာကို အကြိမ်များစွာ နှိပ်ပါ။"
+    }
+  ]
+}
